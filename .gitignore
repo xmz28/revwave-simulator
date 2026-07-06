@@ -1,0 +1,20 @@
+# Local environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# The video project is intentionally kept out of this repository
+remotion-video/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and build output
+*.log
+build/
+dist/
+*.egg-info/
